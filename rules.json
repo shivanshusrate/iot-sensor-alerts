@@ -1,0 +1,4 @@
+{
+  "cold-room-01": {"limit": 8.0, "breach_count": 2, "recovery_count": 2},
+  "server-rack-01": {"limit": 30.0, "breach_count": 3, "recovery_count": 2}
+}
